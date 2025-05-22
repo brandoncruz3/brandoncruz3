@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-- 💼 I’m currently a Staff DevOps Engineer at Ad Hoc LLC working on multiple teams in [CMS](https://www.cms.gov/)
+- 💼 I’m currently a Staff DevOps Engineer at Ad Hoc LLC, working on the Veterans Service Platform Team [VA.gov](https://www.va.gov/)
 - 💻 Python, Terraform, and Observability are my 🍞 & 🧈
 
 <div align="center">
