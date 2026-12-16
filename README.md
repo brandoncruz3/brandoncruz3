@@ -14,6 +14,5 @@
   </a>
   </div>
 
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=brandoncruz3&langs_count=10&show_icons=true&locale=en&layout=compact&theme=light" alt="Brandon's Languages" />
   <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=brandoncruz3&show_icons=true" alt="Brandon's GitHub Stats" />
 </br>
